@@ -1,2 +1,2 @@
-# PSAU-BCpE-Integrated-Academic-Management-System
-PSAU BCpE Integrated Academic Management System Description
+# PSAU-BSCpE-Integrated-Academic-Management-System
+PSAU BSCpE Integrated Academic Management System Description
